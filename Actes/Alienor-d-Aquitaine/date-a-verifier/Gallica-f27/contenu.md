@@ -1,9 +1,3 @@
-# Gallica-f27
+# Aliénor d’Aquitaine — donation à Fontevraud
 
-- Reine : Alienor d Aquitaine
-- Date : date-a-verifier
-- Conservation / cote : BnF, Latin 9230, vue 27
-- Analyse provisoire : Charte latine d’Aliénor ; analyse et date à confirmer.
-- Images fournies à importer : Gallica_btv1b525137296_f27_HD.tif
-
-Notice de travail, non transcription intégrale. Vérifier les droits de diffusion des photographies.
+Date lue sur l’acte : 1199 (année de l’Incarnation et première année du règne de Jean). Don pour le salut des âmes, notamment en mémoire d’Henri et de Richard ; rente de cent livres de Poitiers à Fontevraud pour des anniversaires. Lecture provisoire à vérifier sur édition. Source : https://gallica.bnf.fr/ark:/12148/btv1b525137296/f27.item. BnF Latin 9230. Sceau absent sur la vue.
